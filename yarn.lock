@@ -459,10 +459,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@grammyjs/types@npm:5.0.0":
-  version: 5.0.0
-  resolution: "@grammyjs/types@npm:5.0.0"
-  checksum: 10c0/235f473e9e2d2e1b0d41fa80ec125af79c6b7f27c2e19a0d52ba43c3231518d1fc1fc4f5200918356ba6aac695d36da030354db6fe8f4f9ef0cc7715125cde92
+"@grammyjs/types@npm:5.2.0":
+  version: 5.2.0
+  resolution: "@grammyjs/types@npm:5.2.0"
+  checksum: 10c0/aed48cd88f373767d3d0a440e2d27f9be31eebd34b505f35cf52a7803f9686bedcb040292286da8baab2962b1f3c322c7634eec09e7bfb4c46f1ef832b013b8b
   languageName: node
   linkType: hard
 
@@ -2458,15 +2458,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"grammy@npm:^1.46.0":
-  version: 1.46.0
-  resolution: "grammy@npm:1.46.0"
+"grammy@npm:^1.48.0":
+  version: 1.48.0
+  resolution: "grammy@npm:1.48.0"
   dependencies:
-    "@grammyjs/types": "npm:5.0.0"
+    "@grammyjs/types": "npm:5.2.0"
     abort-controller: "npm:^3.0.0"
     debug: "npm:^4.4.3"
     node-fetch: "npm:^2.7.0"
-  checksum: 10c0/38d78fa9cab044bce8a8093c276b908f01515c7cbb1602995242ec5d2e5b2cbd2ce28b01b58660e8570e45c40288ed913cc5080e537033a6b321b986717d120b
+  checksum: 10c0/8139416241d3b3519950fd4ef1d9d3dd956216560a895996b9859e84c5d992ab9ee01ca0d8015dd7facdfa4851f40d46755f99def9d56da06609363e8ab1c612
   languageName: node
   linkType: hard
 
@@ -2613,7 +2613,7 @@ __metadata:
     eslint-plugin-import-x: "npm:^4.18.1"
     eslint-plugin-n: "npm:^18.5.0"
     globals: "npm:^17.14.0"
-    grammy: "npm:^1.46.0"
+    grammy: "npm:^1.48.0"
     js-yaml: "npm:^5.4.1"
     prettier: "npm:^3.9.10"
     typescript: "npm:^5.9.3"
